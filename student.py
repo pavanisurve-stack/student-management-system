@@ -10,7 +10,9 @@ def remove_student(roll):
 
 
 def search_student(roll):
-    return students.get(roll)
+    if roll in students:
+        return students[roll]
+    return None
 
 
 def update_student(roll,name):
